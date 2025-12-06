@@ -14,10 +14,11 @@ int main(){
 
     double grams, tons, pounds;
     convertWeight(kg, &grams, &tons, &pounds);
-
-    cout<<"\nEquivalent weights:\n";
+    cout<<endl;
+    cout<<"Equivalent weights:\n";
     cout<<"Grams: "<<grams<<" g\n";
     cout<<"Tons: "<<tons<<" t\n";
     cout<<"Pounds: "<<pounds<<" lb\n";
     
 }
+
